@@ -1,0 +1,481 @@
+.nav-item{
+    display: flex;
+    margin-right: 30px;
+    list-style: none;
+    font-size: 23px;
+}
+.carousel-caption-center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: rgb(194, 221, 245);
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+    z-index: 10;
+}
+
+.carousel-caption-center h2 {
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.carousel-caption-center p {
+    font-size: 2rem;
+}
+
+.footer {
+  background-color: #1a1a1a;
+  color: #ccc;
+  padding: 40px 20px 10px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-section {
+  flex: 1 1 200px;
+  min-width: 200px;
+}
+
+.footer-section h3, .footer-section h4 {
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.footer-section p, .footer-section a {
+  font-size: 14px;
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-section a:hover {
+  color: #00c853;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 6px;
+}
+
+.footer-section.social a img {
+  width: 24px;
+  margin-right: 10px;
+  filter: brightness(0) invert(1);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #444;
+  font-size: 13px;
+  color: #aaa;
+}
+
+/*Login Page */
+body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+ .login-body {
+  background-image: url("../images/shop3.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/*For login box*/
+.login-box{
+    background-color: rgb(224, 223, 222);
+    border-radius: 10px;
+    padding: 0px 30px 40px 30px;
+    margin: 150px 475px 200px 500px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    position: fixed;
+}
+
+.logo{
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    border: 3px solid #070707;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    top: -50px;
+    transform: translateY(-60%);
+}
+
+h1{
+    margin-top: 2px;
+}
+/* Registration Page */ 
+.register-body{
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff; /* or your preferred background */
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 400px;
+  padding: 40px;
+  border-radius: 20px;
+  background-color: #1a1a1a;
+  color: #fff;
+  border: 1px solid #333;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 550;
+  letter-spacing: -1px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding-left: 30px;
+  color: #00bfff;
+}
+
+.title::before {
+  width: 10px;
+  height: 10px;
+}
+
+.title::after {
+  width: 10px;
+  height: 10px;
+  animation: pulse 1s linear infinite;
+}
+
+.title::before,
+.title::after {
+  position: absolute;
+  content: "";
+  height: 10px;
+  width: 10px;
+  border-radius: 50%;
+  left: 0px;
+  background-color: #00bfff;
+}
+
+.message, 
+.signin {
+  font-size: 14.5px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.signin {
+  text-align: center;
+}
+
+.signin a:hover {
+  text-decoration: underline royalblue;
+}
+
+.signin a {
+  color: #00bfff;
+}
+
+.form label {
+  position: relative;
+}
+
+.form label .input {
+  background-color: #333;
+  color: #fff;
+  width: 100%;
+  padding: 12px 5px 5px 10px;
+  outline: 0;
+  border: 1px solid rgba(105, 105, 105, 0.397);
+  border-radius: 10px;
+}
+
+.form label .input + span {
+  color: rgba(255, 255, 255, 0.5);
+  position: absolute;
+  left: 10px;
+  top: 0px;
+  font-size: 0.9em;
+  cursor: text;
+  transition: 0.3s ease;
+}
+
+.form label .input:placeholder-shown + span {
+  top: 12.5px;
+  font-size: 0.9em;
+}
+
+.form label .input:focus + span,
+.form label .input:valid + span {
+  color: #00bfff;
+  top: 0px;
+  font-size: 0.7em;
+  font-weight: 600;
+}
+
+.input {
+  font-size: medium;
+}
+
+.submit {
+  border: none;
+  outline: none;
+  padding: 10px;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 16px;
+  transform: .3s ease;
+  background-color: #00bfff;
+}
+
+.submit:hover {
+  background-color: #00bfff96;
+}
+
+@keyframes pulse {
+  from {
+    transform: scale(0.9);
+    opacity: 1;
+  }
+
+  to {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
+/*  about page */
+.about-body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+
+/* Hero Section */
+.hero-section {
+  height: 20vh;
+  position: relative;
+}
+
+.hero-heading {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.hero-subtext {
+  font-size: 1.25rem;
+  margin-top: 10px;
+}
+
+/* Main Content Sections */
+.about-content {
+  max-width: 1100px;
+}
+
+.section-title {
+  font-size: 1.8rem;
+  color: #28a745;
+  margin-bottom: 15px;
+}
+
+.section-text {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.about-img {
+  transition: transform 0.3s ease-in-out;
+  border-radius: 10px;
+}
+
+.about-img:hover {
+  transform: scale(1.03);
+}
+
+/* Goals List */
+.goals-list {
+  list-style: none;
+  padding-left: 0;
+  font-size: 1.05rem;
+}
+
+.goals-list li::before {
+  content: "✔️ ";
+  margin-right: 8px;
+  color: #28a745;
+}
+
+/* Footer */
+.about-footer {
+  font-size: 0.95rem;
+}
+
+/* Contact Us */
+/* Hero section background */
+/* Container */
+.contact-page{
+  background-image: url('../images/contactbg.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.contact-container {
+    max-width: 700px;
+    margin: 50px auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.contact-heading {
+    text-align: center;
+    font-size: 28px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+/* Description */
+.contact-description {
+    font-size: 16px;
+    color: #555;
+    text-align: cen
+}
+
+/* Profile page */
+.profile{
+  background-image: url('../images/profile.webp');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.dashboard-card {
+  max-width: 1200px;
+  max-height: 800px;
+  margin: auto;
+  background: #fff;
+  border-radius: 1rem;
+}
+
+.profile-pic {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border: 3px solid #28a745;
+}
+
+.stat-box {
+  font-size: 1rem;
+  background-color: #f8f9fa;
+  transition: 0.3s ease;
+}
+
+.stat-box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/*add item*/
+body {
+  background-color: #f8f9fa;
+}
+
+.form-container {
+  background: white;
+  border-radius: 12px;
+}
+
+.form-title {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.form-label {
+  font-weight: 500;
+}
+
+.btn-primary {
+  background-color: #4CAF50;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #45a049;
+}
+
+/* Inventory Page Styling */
+
+.hover-effect:hover {
+  transform: translateY(-5px);
+  transition: all 0.3s ease-in-out;
+}
+
+.icon-circle {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  margin: 0 auto;
+}
+
+.card {
+  transition: all 0.3s ease-in-out;
+}
+
+.card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ------- saving  --------*/
+body {
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.card {
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.savings {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #28a745;
+}
+
+.summary-card {
+  transition: transform 0.3s ease-in-out;
+}
+
+.summary-card:hover {
+  transform: translateY(-8px);
+}
+

@@ -1,0 +1,142 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About | Grocery Waste Manager</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'Styles/style.css' %}">
+</head>
+
+<body class="about-body">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-xl navbar-light" style="background-color: #a9cae3;">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="{% static 'images/logo.jpeg' %}" alt="Logo" width="80" height="80" class="d-inline-block align-text-top">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="{% url 'index' %}"><b>Home</b></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'about' %}""><b>About</b></a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <b>Features</b>
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="#">Functionality</a></li>
+                            <li><a class="dropdown-item" href="#">How it works</a></li>
+                        </ul>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'contact' %}"><b>Contact Us</b></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section class="hero-section d-flex align-items-center text-black text-center">
+        <div class="container">
+            <h1 class="hero-heading">Track. Save. Sustain.</h1>
+            <p class="hero-subtext">Empowering both shops and homes to fight grocery waste.</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="about-content container py-5">
+        <div class="row align-items-center mb-5">
+            <div class="col-md-5">
+                <img src="{% static 'images/problem.jpg' %}"class="about-img img-fluid rounded shadow" alt="">
+            </div>
+            <div class="col-md-6">
+                <h3 class="section-title">🌍 The Problem</h3>
+                <p class="section-text">Whether it's leftover stock in stores or forgotten items in homes, food waste is
+                    a global issue. Poor tracking and over-purchasing lead to massive waste — hurting both the
+                    environment and your wallet.</p>
+            </div>
+        </div>
+
+        <div class="row align-items-center mb-5 flex-md-row-reverse">
+            <div class="col-md-6">
+                <img src="{% static 'images/solution.jpg' %}" class="about-img img-fluid rounded shadow" alt="">
+            </div>
+            <div class="col-md-6">
+                <h3 class="section-title">💡 Our Solution</h3>
+                <p class="section-text">Our app helps both store owners and households manage grocery inventories
+                    smartly. Track expiry dates, log waste daily, and visualize your waste patterns to take action
+                    early.</p>
+            </div>
+        </div>
+
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <img src="{% static 'images/goal.jpg' %}" class="about-img img-fluid rounded shadow" alt="">
+            </div>
+            <div class="col-md-6">
+                <h3 class="section-title">🎯 Our Goals</h3>
+                <ul class="goals-list">
+                    <li>Reduce waste from shelves, pantries, and storerooms</li>
+                    <li>Optimize stock rotation in retail and kitchen settings</li>
+                    <li>Contribute to environmental sustainability</li>
+                    <li>Save costs through smart inventory control</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-section about">
+                <h3>Grocery Waste Manager</h3>
+                <p>Track groceries, reduce waste, and support a sustainable lifestyle.</p>
+            </div>
+
+            <div class="footer-section links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="{% url 'index' %}">Home</a></li>
+                    <li><a href="#">Features</a></li>
+                    <li><a href="{% url 'about' %}">About</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section contact">
+                <h4>Contact</h4>
+                <p>Email: support@grocerywasteapp.com</p>
+                <p>Phone: +91-9876543210</p>
+                <p>Location: Pune, India</p>
+            </div>
+
+            <div class="footer-section social">
+                <h4>Follow Us</h4>
+                <a href="#"><img src="{% static 'facebook-icon.png' %}" alt="Facebook" /></a>
+                <a href="#"><img src="{% static 'instagram-icon.png' %}" alt="Instagram" /></a>
+                <a href="#"><img src="{% static 'linkedin-icon.png' %}" alt="LinkedIn" /></a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Grocery Waste Manager. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="{% static 'https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js' %}"></script>
+</body>
+
+</html>
